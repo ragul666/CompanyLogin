@@ -1,0 +1,23 @@
+# Ignore everything in home directory
+*
+
+# Allow the project path through
+!Documents/
+!Documents/GitHub/
+!Documents/GitHub/SDE-II/
+!Documents/GitHub/SDE-II/workflow_management/
+!Documents/GitHub/SDE-II/workflow_management/**
+
+# Still ignore these inside the project
+Documents/GitHub/SDE-II/workflow_management/**/node_modules/
+Documents/GitHub/SDE-II/workflow_management/**/.next/
+Documents/GitHub/SDE-II/workflow_management/**/.env
+Documents/GitHub/SDE-II/workflow_management/**/.env.local
+Documents/GitHub/SDE-II/workflow_management/**/__pycache__/
+Documents/GitHub/SDE-II/workflow_management/**/venv/
+Documents/GitHub/SDE-II/workflow_management/**/.DS_Store
+Documents/GitHub/SDE-II/workflow_management/**/uploads/
+Documents/GitHub/SDE-II/workflow_management/**/package-lock.json
+Documents/GitHub/SDE-II/workflow_management/**/PROJECT_DOCUMENTATION.md
+Documents/GitHub/SDE-II/workflow_management/**/QA_GUIDE.md
+Documents/GitHub/SDE-II/workflow_management/**/USER_TESTING_GUIDE.md
