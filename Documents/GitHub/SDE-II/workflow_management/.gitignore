@@ -72,3 +72,11 @@ uploads/
 # Logs
 *.log
 logs/
+
+# Reference docs (local only, not for repo)
+PROJECT_DOCUMENTATION.md
+QA_GUIDE.md
+USER_TESTING_GUIDE.md
+
+# Package lock (optional - regenerated on npm install)
+package-lock.json
